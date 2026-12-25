@@ -26,7 +26,7 @@ Most of my client code is private, so the case studies are the best place to see
 
 - **CSS:** [clamp() generator](https://zeshanhaider.com/tools/css-clamp-generator/) · [clip-path generator](https://zeshanhaider.com/tools/css-clip-path-generator/) · [gradient generator](https://zeshanhaider.com/tools/css-gradient-generator/) · [box-shadow generator](https://zeshanhaider.com/tools/css-box-shadow-generator/) · [px to rem](https://zeshanhaider.com/tools/px-to-rem-converter/)
 - **Design:** [color contrast checker](https://zeshanhaider.com/tools/color-contrast-checker/) · [SVG sparkline generator](https://zeshanhaider.com/tools/svg-sparkline-generator/)
-- **Sellers:** [eBay fees](https://zeshanhaider.com/tools/ebay-fee-calculator/) · [Etsy fees](https://zeshanhaider.com/tools/etsy-fee-calculator/) · [PayPal fees](https://zeshanhaider.com/tools/paypal-fee-calculator/) · [margin and markup](https://zeshanhaider.com/tools/profit-margin-markup-calculator/)
+- **Sellers and freelancers:** [eBay fees](https://zeshanhaider.com/tools/ebay-fee-calculator/) · [Etsy fees](https://zeshanhaider.com/tools/etsy-fee-calculator/) · [PayPal fees](https://zeshanhaider.com/tools/paypal-fee-calculator/) · [Fiverr fees](https://zeshanhaider.com/tools/fiverr-fee-calculator/) · [margin and markup](https://zeshanhaider.com/tools/profit-margin-markup-calculator/) · [time zone converter](https://zeshanhaider.com/tools/time-zone-converter/)
 - **Audio:** [speech to text](https://zeshanhaider.com/tools/audio-to-text/) in almost 100 languages
 
-[See all the tools](https://zeshanhaider.com/tools/)
+[Use them on my site](https://zeshanhaider.com/tools/) or [get the code](https://github.com/Zeeshan-Haider-007/free-web-tools) (MIT licence).
